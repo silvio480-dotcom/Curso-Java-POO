@@ -6,12 +6,20 @@ public class Aula06 {
         
         ControleRemoto C = new ControleRemoto();
         
-        //C.ligar();
+        C.ligar();
         C.maisVolume();
         C.maisVolume();
         C.play();
+        
         C.abrirMenu();
         C.fecharMenu();
+        C.fecharMenu();
+        C.abrirMenu();
+        C.menosVolume();
+       C.menosVolume();
+        //C.maisVolume();
+        C.menosVolume();
+        C.abrirMenu();
         
         
 
