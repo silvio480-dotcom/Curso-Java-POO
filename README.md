@@ -2,7 +2,6 @@
 
 ![Java]( https://img.shields.io/badge/Linguagem-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![POO]( https://img.shields.io/badge/Paradigma-Orienta%C3%A7%C3%A3o%20a%20Objetos-00599C?style=for-the-badge)
-![Curso em Vídeo](https://img.shields.io/badge/Plataforma-Curso%20em%20V%C3%ADdeo-1A1A2E?style=for-the-badge&logo=youtube&logoColor=red)
 ![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge)
 
 Repositório criado para armazenar meus códigos-fonte, exercícios teóricos, desafios práticos e projetos desenvolvidos durante o **Curso de Java POO**, ministrado gratuitamente pelo professor **Gustavo Guanabara** na plataforma **Curso em Vídeo**.
